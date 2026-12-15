@@ -1,0 +1,21 @@
+import calendar
+import os
+os.system('cls')
+while True:
+    print("1 - consultar calendário")
+    print("2 - sair")
+    opcao = input("Digite a opção desejada: ").strip()
+    match opcao:
+        case "1":
+            ano = int(input("Digite o ano: "))
+            mes =int(input("Digite o mês: "))
+            os.system('cls')
+            if mes <=12 and mes >=1:
+                print(calendar.month(ano, mes))
+            else:
+                print("numero do mes inválido!")
+            continue
+        case "2":
+            break
+      
+
